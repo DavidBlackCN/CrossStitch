@@ -18,7 +18,7 @@
     "crossstitch.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.11",
-    "minecraft": ">=1.19.3"
+    "fabricloader": ">=0.19.2",
+    "minecraft": ">=1.21.11"
   }
 }
